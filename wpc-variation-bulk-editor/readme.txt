@@ -3,7 +3,7 @@ Contributors: wpclever
 Donate link: https://wpclever.net
 Tags: woocommerce, wpc, variation, bulk editor
 Tested up to: 7.1
-Stable tag: 1.2.9
+Stable tag: 1.3.0
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -60,6 +60,10 @@ Please try other plugins from us:
 4. All done! Now you can use the bulk editor when editing the variable product
 
 == Changelog ==
+
+= 1.3.0 =
+* Fixed: Minor CSS/JS issues in the backend
+* Updated: Compatible with WP 7.1 & Woo 11.2
 
 = 1.2.9 =
 * Fixed: Minor CSS/JS issues in the backend
