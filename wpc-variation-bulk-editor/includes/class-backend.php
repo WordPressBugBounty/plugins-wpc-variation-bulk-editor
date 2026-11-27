@@ -57,6 +57,8 @@ class Wpcvb_Backend {
                 $variation        = get_post( $variation_id );
                 $variation_object = wc_get_product_object( 'variation', $variation_id );
                 $variation_data   = [];
+                // Required by newer WooCommerce (Cost of Goods Sold). Null hides the cost field, as the bulk update handler does not save it.
+                $base_cost = null;
                 include dirname( WC_PLUGIN_FILE ) . '/includes/admin/meta-boxes/views/html-variation-admin.php';
                 ?>
                 <div class="wpcvb-submit">

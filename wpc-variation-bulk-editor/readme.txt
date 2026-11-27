@@ -3,7 +3,7 @@ Contributors: wpclever
 Donate link: https://wpclever.net
 Tags: woocommerce, wpc, variation, bulk editor
 Tested up to: 7.1
-Stable tag: 1.3.0
+Stable tag: 1.3.1
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -60,6 +60,9 @@ Please try other plugins from us:
 4. All done! Now you can use the bulk editor when editing the variable product
 
 == Changelog ==
+
+= 1.3.1 =
+* Fixed: Undefined variable $base_cost warning with newer WooCommerce (Cost of Goods Sold)
 
 = 1.3.0 =
 * Fixed: Minor CSS/JS issues in the backend
