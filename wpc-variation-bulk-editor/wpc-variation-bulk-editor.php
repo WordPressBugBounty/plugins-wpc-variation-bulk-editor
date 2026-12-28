@@ -8,15 +8,15 @@ Author URI: https://wpclever.net
 Text Domain: wpc-variation-bulk-editor
 Domain Path: /languages/
 Requires Plugins: woocommerce
-Version: 1.3.1
+Version: 1.3.2
 Requires at least: 5.9
 WC requires at least: 3.0
-WC tested up to: 11.3
+WC tested up to: 11.4
 License: GPLv2 or later
-License URI: http://www.gnu.org/licenses/gpl-2.0.html
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
 */
 
-! defined( 'WPCVB_VERSION' ) && define( 'WPCVB_VERSION', '1.3.1' );
+! defined( 'WPCVB_VERSION' ) && define( 'WPCVB_VERSION', '1.3.2' );
 ! defined( 'WPCVB_LITE' ) && define( 'WPCVB_LITE', __FILE__ );
 ! defined( 'WPCVB_FILE' ) && define( 'WPCVB_FILE', __FILE__ );
 ! defined( 'WPCVB_URI' ) && define( 'WPCVB_URI', plugin_dir_url( __FILE__ ) );
@@ -24,7 +24,7 @@ License URI: http://www.gnu.org/licenses/gpl-2.0.html
 ! defined( 'WPCVB_REVIEWS' ) && define( 'WPCVB_REVIEWS', 'https://wordpress.org/support/plugin/wpc-variation-bulk-editor/reviews/' );
 ! defined( 'WPCVB_SUPPORT' ) && define( 'WPCVB_SUPPORT', 'https://wpclever.net/support/?utm_source=support&utm_medium=wpcpq&utm_campaign=wporg' );
 ! defined( 'WPCVB_CHANGELOG' ) && define( 'WPCVB_CHANGELOG', 'https://wordpress.org/plugins/wpc-variation-bulk-editor/#developers' );
-! defined( 'WPCVB_DISCUSSION' ) && define( 'WPCVB_DISCUSSION', 'https://wordpress.org/support/plugin/wpc-variation-bulk-editor' );
+! defined( 'WPCVB_DISCUSSION' ) && define( 'WPCVB_DISCUSSION', 'https://wordpress.org/support/plugin/wpc-variation-bulk-editor/' );
 
 // WPC Core
 require_once __DIR__ . '/includes/wpc-core/wpc-core.php';
